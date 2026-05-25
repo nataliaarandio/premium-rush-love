@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nuestra Ruta</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet -->
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet/dist/leaflet.css"
+  />
+
+</head>
+<body>
+
+  <div id="intro">
+    <h1>Nuestras rutas del amor</h1>
+    <p>Destino: felicidad contigo ❤️</p>
+    <button id="startBtn">INICIAR RUTA</button>
+  </div>
+
+  <div id="map"></div>
+
+  <div id="memoryCard" class="hidden">
+    <h2 id="memoryTitle"></h2>
+    <p id="memoryText"></p>
+  </div>
+
+  <div id="sceneOverlay" class="hidden">
+
+    <video id="sceneVideo" autoplay muted></video>
+
+    <div id="sceneText"></div>
+
+  </div>
+  <div id="finalScreen" class="hidden">
+
+  <div class="final-content">
+
+    <h1>Recorrido completado❤️, Pero la historia continua</h1>
+
+    <p>
+      7 años.<br>
+      Miles de kilómetros.<br>
+      Un solo destino:<br>
+      nosotros.
+    </p>
+
+  </div>
+
+</div>
+
+
+</div>
+
+  
+
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <audio id="bgMusic" loop>
+    <source src="music/oruguitas.mp3" type="audio/mp3">
+    </audio>
+  <script src="script.js"></script>
+
+</body>
+</html>
